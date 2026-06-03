@@ -1,0 +1,9 @@
+flask>=3.0
+pyotp
+numpy
+opencv-python
+psycopg2-binary
+qrcode[pil]
+insightface
+onnxruntime
+werkzeug
